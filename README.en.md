@@ -4,10 +4,11 @@
 <p align="center">
   <a href="https://github.com/nsflare/AIBarrier/releases/latest"><b>Download</b></a> ·
   <a href="https://license.nestssl.com/en/buy/aibarrier-macos">Buy</a> ·
-  <a href="README.md">简体中文</a>
+  <a href="README.md">简体中文</a> ·
+  <a href="README.zh-Hant.md">繁體中文</a>
 </p>
 
-<p align="center"><img src="images/overview.png" width="760" alt="AIBarrier overview (Simplified Chinese interface)"></p>
+<p align="center"><img src="images/overview.en.png" width="760" alt="AIBarrier overview"></p>
 
 ## Why
 

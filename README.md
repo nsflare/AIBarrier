@@ -4,6 +4,7 @@
 <p align="center">
   <a href="https://github.com/nsflare/AIBarrier/releases/latest"><b>下载最新版</b></a> ·
   <a href="https://license.nestssl.com/zh/buy/aibarrier-macos">购买</a> ·
+  <a href="README.zh-Hant.md">繁體中文</a> ·
   <a href="README.en.md">English</a>
 </p>
 
