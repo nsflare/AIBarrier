@@ -1,0 +1,89 @@
+# AIBarrier 隐私声明 / Privacy Policy
+
+---
+
+## 简体中文
+
+生效日期：2026 年 12 月 16 日
+
+AIBarrier 由 NSFLARE LTD 开发。AIBarrier 在你的 Mac 上检查出站连接，在网络出口不合规时阻止 AI 应用连接。我们尽量少收集数据：**拦截判断全部在本机完成，不上传访问记录，不做统计埋点，不需要注册账号。**
+
+### 1. 在本机处理、不离开你电脑的数据
+
+- **出站连接信息**：防护内核（系统扩展）在本机查看连接的目标域名、地址、端口，以及发起连接的程序（名称、路径、签名标识），用于判断是否拦截。这些信息不上传。
+- **拦截记录**：被拦截或临时放行的连接会记录时间、程序、目标、出口国家或地区和原因，保存在本机（`~/Library/Application Support/AIBarrier/`），用于“拦截与审计”页面。你可以随时清空。
+- **设置**：受保护的服务、允许的地区、禁止联网的应用等，保存在本机。
+
+### 2. 会发出的网络请求
+
+| 用途 | 发往 | 发送的内容 |
+| :-- | :-- | :-- |
+| 出口检测 | Cloudflare（`1.1.1.1`、`www.cloudflare.com`）、受保护 AI 服务公开的 `/cdn-cgi/trace`（如 `claude.ai`、`chatgpt.com`） | 普通 HTTPS 请求，不带任何账号信息或 Cookie。对方会看到你的出口 IP，这正是检测要读取的 |
+| 出口检测兜底 | `api.ip.sb`、`ipinfo.io` | 同上，只用于获取出口 IP 所在的国家或地区 |
+| 解析检测域名 | 阿里 DNS（`223.5.5.5`，DNS over HTTPS） | 只查询 `www.cloudflare.com` 的地址 |
+| 检查更新 | GitHub | 应用名称和版本号，不发送设备信息 |
+| 激活与授权同步（每 7 天一次） | `license.nestssl.com` | 激活码、设备标识的哈希值（不是原始硬件标识）、Mac 机型（如 Mac15,3）、App 版本 |
+
+### 3. 授权服务
+
+激活码的签发、激活与同步由 NSFLARE LTD 运营的授权服务 `license.nestssl.com` 提供，服务器位于中国境内。它只用这些数据完成激活和防止激活码滥用（每个激活码最多 2 台 Mac），**不保存你的 IP 地址**。购买时的付款由支付宝或 Stripe 处理；选择 Stripe 时，Stripe 是法律上的卖家，付款信息由 Stripe 按其隐私政策处理，我们看不到你的卡号。
+
+试用开始时间、授权令牌和激活码保存在你本机的登录钥匙串里，不上传。
+
+### 4. 诊断报告
+
+只有你主动点“复制诊断报告”或“导出”时才会生成，由你自己决定是否发给我们。报告已脱敏：出口 IP 只保留前两段，用户目录替换为 `~`，只包含受保护服务的域名，不含账号信息；会包含最近被拦截程序的名称与路径。
+
+### 5. 不做的事
+
+- 不读取、不上传你与 AI 服务之间的通信内容（HTTPS 内容本来也看不到）。
+- 不提供代理或节点，不改变你的网络路由。
+- 不出售或与第三方共享数据，不投放广告。
+
+### 6. 联系我们
+
+如对本声明有疑问，请发邮件至 [support@nsflare.com](mailto:support@nsflare.com)。
+
+---
+
+## English
+
+Effective date: December 16, 2026
+
+AIBarrier is developed by NSFLARE LTD. It checks outgoing connections on your Mac and blocks AI apps when your network exit is in a region the AI service does not support. We collect as little as possible: **all blocking decisions are made on your Mac. We do not upload your browsing records, we do not use analytics, and no account is required.**
+
+### 1. Data processed on your Mac only
+
+- **Outgoing connections**: the protection engine (a system extension) looks at each connection's destination domain, address and port, and the program making it (name, path, signing ID), to decide whether to block it. None of this is uploaded.
+- **Block log**: blocked or temporarily allowed connections are logged with time, program, destination, exit country or region and reason, stored on your Mac (`~/Library/Application Support/AIBarrier/`) for the Activity page. You can clear it at any time.
+- **Settings**: protected services, allowed regions, blocked apps and so on are stored on your Mac.
+
+### 2. Network requests AIBarrier makes
+
+| Purpose | Sent to | What is sent |
+| :-- | :-- | :-- |
+| Exit check | Cloudflare (`1.1.1.1`, `www.cloudflare.com`) and the public `/cdn-cgi/trace` of protected AI services (such as `claude.ai`, `chatgpt.com`) | Plain HTTPS requests with no account information or cookies. The server sees your exit IP, which is exactly what the check reads |
+| Exit check fallback | `api.ip.sb`, `ipinfo.io` | Same as above, only to learn the country or region of your exit IP |
+| Resolving the check domain | AliDNS (`223.5.5.5`, DNS over HTTPS) | Only the address of `www.cloudflare.com` |
+| Update check | GitHub | App name and version only, no device information |
+| Activation and license sync (every 7 days) | `license.nestssl.com` | License key, a hash of the device identifier (not the hardware identifier itself), Mac model (such as Mac15,3), app version |
+
+### 3. License service
+
+License keys are issued, activated and synced by `license.nestssl.com`, operated by NSFLARE LTD with servers in mainland China. This data is used only to activate your license and to prevent misuse of license keys (each key works on up to 2 Macs). **The server does not store your IP address.** Payments are handled by Alipay or Stripe. When you pay with Stripe, Stripe is the merchant of record and processes your payment details under its own privacy policy; we never see your card number.
+
+The trial start time, license token and license key are stored in your login keychain on your Mac and are not uploaded.
+
+### 4. Diagnostic reports
+
+A report is created only when you choose Copy Diagnostic Report or Export, and you decide whether to send it to us. Reports are redacted: exit IPs keep only the first two parts, your home folder is replaced with `~`, only protected services' domains are included, and no account information is included. They do include the names and paths of recently blocked programs.
+
+### 5. What we don't do
+
+- We don't read or upload what you exchange with AI services (HTTPS content isn't visible to us anyway).
+- We don't provide proxies or nodes, and we don't change your network routing.
+- We don't sell or share data with third parties, and we don't show ads.
+
+### 6. Contact
+
+If you have questions about this policy, email [support@nsflare.com](mailto:support@nsflare.com).
