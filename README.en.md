@@ -57,6 +57,17 @@ The app is signed by NSFLARE LTD and notarized by Apple.
 
 AIBarrier reduces accidental connections. It can't guarantee that a provider won't restrict your account.
 
+## If protection was turned off
+
+Open AIBarrier, go to **Settings & Diagnostics** and click **Check & Repair** in the protection engine section. It checks each part and fixes what it can. For anything it can't fix, it tells you where to go in System Settings and gives you a button that opens that page.
+
+To fix it yourself in System Settings, start from where it was turned off (names are from macOS 15 and later and may differ a little on older versions):
+
+- **Filter disabled or removed** (System Settings → Network → Filters): click **Re-enable** in AIBarrier (if you reopened AIBarrier after the filter was removed, the button is **Enable Protection Engine**).
+- **Network extension turned off** (System Settings → General → Login Items & Extensions → Extensions → Network Extensions ⓘ): turn AIBarrier back on. No restart needed. AIBarrier can't change this switch itself. If AIBarrier still shows protection as off afterwards, click **Re-enable**.
+- **Open at login turned off**: if AIBarrier was removed from “Open at Login”, turn on **Open at login** again in AIBarrier's settings. If it was turned off under “Allow in the Background”, turn it back on there.
+- **AIBarrier was quit**: open it again from Applications.
+
 ## Pricing
 
 Free for 7 days with every feature. After that, a one-time purchase: **£2.99** (Stripe) or **¥19** (Alipay), with free 1.x updates and up to 2 Macs per license key.
