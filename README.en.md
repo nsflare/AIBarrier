@@ -73,6 +73,8 @@ If the trial ends and you haven't activated, AIBarrier **stops blocking** and al
 - Update checks contact GitHub.
 - Activation and a license sync every 7 days send your license key, a hash of the device identifier, Mac model and app version to `license.nestssl.com`, which is hosted in mainland China.
 
+See the full [Privacy Policy](PRIVACY.md#english).
+
 ## Uninstall
 
 1. In AIBarrier, go to **Settings & Diagnostics** and click **Uninstall Protection Engine…**
