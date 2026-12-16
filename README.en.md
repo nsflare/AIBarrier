@@ -60,7 +60,7 @@ AIBarrier reduces accidental connections. It can't guarantee that a provider won
 
 ## If protection was turned off
 
-Open AIBarrier, go to **Settings & Diagnostics** and click **Check & Repair** in the protection engine section. It checks each part and fixes what it can. For anything it can't fix, it tells you where to go in System Settings and gives you a button that opens that page.
+Open AIBarrier, go to **Settings** and click **Check & Repair** in the protection engine section. It checks each part and fixes what it can. For anything it can't fix, it tells you where to go in System Settings and gives you a button that opens that page.
 
 To fix it yourself in System Settings, start from where it was turned off (names are from macOS 15 and later and may differ a little on older versions):
 
@@ -89,14 +89,14 @@ See the full [Privacy Policy](PRIVACY.md#english).
 
 ## Uninstall
 
-1. In AIBarrier, go to **Settings & Diagnostics** and click **Uninstall Protection Engine…**
+1. In AIBarrier, go to **Settings** and click **Uninstall Protection Engine…**
 2. Quit AIBarrier and move it to the Trash.
 
 Uninstall the protection engine before deleting the app.
 
 ## Feedback
 
-Open an [issue](https://github.com/nsflare/AIBarrier/issues). You can attach the diagnostic report from Settings & Diagnostics. It is redacted, but issues are public, so read it first. **Never post your license key.**
+Open an [issue](https://github.com/nsflare/AIBarrier/issues). You can attach the diagnostic report (Help menu → Troubleshooting). It is redacted, but issues are public, so read it first. **Never post your license key.**
 
 ---
 
