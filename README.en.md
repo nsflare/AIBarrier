@@ -71,7 +71,7 @@ To fix it yourself in System Settings, start from where it was turned off (names
 
 ## Pricing
 
-Free for 7 days with every feature. After that, a one-time purchase: **£2.99** (Stripe) or **¥19** (Alipay), with free 1.x updates and up to 2 Macs per license key.
+Free for 7 days with every feature. After that, a one-time purchase: **£2.99** (Stripe) or **¥19** (Alipay), with all future updates free and up to 2 Macs per license key.
 
 If the trial ends and you haven't activated, AIBarrier **stops blocking** and all connections go out as usual.
 
