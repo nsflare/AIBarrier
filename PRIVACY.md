@@ -4,7 +4,7 @@
 
 ## 简体中文
 
-生效日期：2026 年 12 月 16 日
+生效日期：2026 年 12 月 17 日
 
 AIBarrier 由 NSFLARE LTD 开发。AIBarrier 在你的 Mac 上检查出站连接，在网络出口不合规时阻止 AI 应用连接。我们尽量少收集数据：**拦截判断全部在本机完成，不上传访问记录，不做统计埋点，不需要注册账号。**
 
@@ -13,6 +13,7 @@ AIBarrier 由 NSFLARE LTD 开发。AIBarrier 在你的 Mac 上检查出站连接
 - **出站连接信息**：防护内核（系统扩展）在本机查看连接的目标域名、地址、端口，以及发起连接的程序（名称、路径、签名标识），用于判断是否拦截。这些信息不上传。
 - **拦截记录**：被拦截或临时放行的连接会记录时间、程序、目标、出口国家或地区和原因，保存在本机（`~/Library/Application Support/AIBarrier/`），用于“拦截与审计”页面。你可以随时清空。
 - **设置**：受保护的服务、允许的地区、禁止联网的应用等，保存在本机。
+- **终端状态栏**：当前状态（如“🟢 AIBarrier US”）写在本机 `~/Library/Application Support/AIBarrier/status.json`，供 Claude Code 等终端工具显示。只有你在设置中点“添加到 Claude Code”时，AIBarrier 才会在 `~/.claude/settings.json` 中加入一行状态栏设置，并在同一目录留一份备份；该文件的其他内容不作他用、不上传。
 
 ### 2. 会发出的网络请求
 
@@ -48,7 +49,7 @@ AIBarrier 由 NSFLARE LTD 开发。AIBarrier 在你的 Mac 上检查出站连接
 
 ## 繁體中文
 
-生效日期：2026 年 12 月 16 日
+生效日期：2026 年 12 月 17 日
 
 AIBarrier 由 NSFLARE LTD 開發。AIBarrier 在你的 Mac 上檢查對外連線，在網絡出口不合規時阻止 AI 應用程式連線。我們盡量少收集資料：**攔截判斷全部在本機完成，不上傳瀏覽紀錄，不做統計追蹤，不需要註冊帳户。**
 
@@ -57,6 +58,7 @@ AIBarrier 由 NSFLARE LTD 開發。AIBarrier 在你的 Mac 上檢查對外連線
 - **對外連線資料**：防護核心（系統延伸功能）在本機查看連線的目標網域、地址、連接埠，以及發起連線的程式（名稱、路徑、簽名識別碼），用於判斷是否攔截。這些資料不上傳。
 - **攔截紀錄**：被攔截或暫時放行的連線會記錄時間、程式、目標、出口國家或地區和原因，儲存在本機（`~/Library/Application Support/AIBarrier/`），用於「攔截與稽核」頁面。你可以隨時清空。
 - **設定**：受保護的服務、允許的地區、禁止連網的應用程式等，儲存在本機。
+- **終端機狀態列**：目前狀態（如「🟢 AIBarrier US」）寫在本機 `~/Library/Application Support/AIBarrier/status.json`，供 Claude Code 等終端機工具顯示。只有你在設定中點「加入 Claude Code」時，AIBarrier 才會在 `~/.claude/settings.json` 中加入一行狀態列設定，並在同一目錄留一份備份；該檔案的其他內容不作他用、不會上載。
 
 ### 2. 會送出的網絡請求
 
@@ -92,7 +94,7 @@ AIBarrier 由 NSFLARE LTD 開發。AIBarrier 在你的 Mac 上檢查對外連線
 
 ## English
 
-Effective date: December 16, 2026
+Effective date: December 17, 2026
 
 AIBarrier is developed by NSFLARE LTD. It checks outgoing connections on your Mac and blocks AI apps when your network exit is in a region the AI service does not support. We collect as little as possible: **all blocking decisions are made on your Mac. We do not upload your browsing records, we do not use analytics, and no account is required.**
 
@@ -101,6 +103,7 @@ AIBarrier is developed by NSFLARE LTD. It checks outgoing connections on your Ma
 - **Outgoing connections**: the protection engine (a system extension) looks at each connection's destination domain, address and port, and the program making it (name, path, signing ID), to decide whether to block it. None of this is uploaded.
 - **Block log**: blocked or temporarily allowed connections are logged with time, program, destination, exit country or region and reason, stored on your Mac (`~/Library/Application Support/AIBarrier/`) for the Activity page. You can clear it at any time.
 - **Settings**: protected services, allowed regions, blocked apps and so on are stored on your Mac.
+- **Terminal status line**: the current status (such as "🟢 AIBarrier US") is written to `~/Library/Application Support/AIBarrier/status.json` on your Mac so Claude Code and other terminal tools can show it. Only when you click **Add to Claude Code** in Settings does AIBarrier add one status line setting to `~/.claude/settings.json`, keeping a backup in the same folder. Nothing else in that file is used or uploaded.
 
 ### 2. Network requests AIBarrier makes
 
